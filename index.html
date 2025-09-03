@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiche de Besoins Client – AFG EXPRESS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <div class="logo-container">
+        <img src="logo.png" alt="Logo" class="logo">
+    </div>
+    
+  <h1>FICHE DE BESOINS CLIENT – <span>AFG EXPRESS</span></h1>
+  <p class="intro">
+    À retourner par WhatsApp pour un traitement rapide de votre besoin ponctuel.<br>
+    Ce service ne nécessite pas de contrat.<br>
+    Un contrat de non-divulgation sera signé.
+    <br><br>
+  </p>
+
+  <form id="besoinForm">
+    <h2>1. Informations du client</h2>
+    <label for="client">Nom du client / structure :</label>
+    <input type="text" id="client" name="client" required>
+
+    <label for="contact">Personne à contacter :</label>
+    <input type="text" id="contact" name="contact" required>
+
+    <label for="phone">Téléphone / WhatsApp :</label>
+    <input type="text" id="phone" name="phone" required>
+
+    <label for="email">Email (facultatif) :</label>
+    <input type="email" id="email" name="email">
+
+    <h2>2. Objet de la demande express</h2>
+    <select id="objet" name="objet" required>
+      <option value="">-- Sélectionnez --</option>
+      <option>Réponse à une question fiscale ou comptable urgente</option>
+      <option>Aide pour une déclaration ou un formulaire</option>
+      <option>Vérification rapide d’un document</option>
+      <option>Simulation de charges / fiscalité</option>
+      <option>Rédaction d’un courrier ou document administratif</option>
+      <option>Autre</option>
+    </select>
+
+    <h2>3. Niveau d’urgence</h2>
+    <select id="urgence" name="urgence" required>
+      <option value="">-- Sélectionnez --</option>
+      <option>Traitement immédiat (dans les 3 heures)</option>
+      <option>Traitement express (dans la journée)</option>
+      <option>Traitement standard (sous 48h)</option>
+    </select>
+
+    <h2>4. Pièces ou informations à fournir</h2>
+    <select id="pieces" name="pieces" required>
+      <option value="">-- Sélectionnez --</option>
+      <option>Oui, j’ai des pièces à transmettre</option>
+      <option>Non, tout est déjà dans ma demande</option>
+    </select>
+
+    <h2>5. Paiement</h2>
+    <select id="paiement" name="paiement" required>
+      <option value="">-- Sélectionnez --</option>
+      <option>Mobile Money (Orange / Wave)</option>
+      <option>Virement bancaire</option>
+    </select>
+
+    <h2>6. Commentaires supplémentaires</h2>
+    <textarea id="commentaires" name="commentaires" rows="4"></textarea>
+
+    <button type="submit">Envoyer par WhatsApp</button>
+  </form>
+
+  <p class="note">
+    <strong>NB :</strong> Le traitement commence après réception de cette fiche complétée
+    <br>+ confirmation du paiement ou de la prise en charge.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
